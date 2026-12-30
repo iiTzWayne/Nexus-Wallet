@@ -1,0 +1,36 @@
+# Exclude unrelated/older folders and archives
+E-Banking Wallet App/
+E-BankingWalletAppAPI/
+*.zip
+
+# Secrets and local configuration
+.env
+.env.*
+appsettings.json
+appsettings.Development.json
+
+# Java / Maven / Tomcat / IntelliJ
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.idea/
+.smarttomcat/
+*.iml
+*.iws
+*.ipr
+*.log
+.classpath
+.project
+.settings/
+
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+build_output.txt
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/

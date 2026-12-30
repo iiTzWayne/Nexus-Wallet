@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Merchant Portal",
+  "description": "A merchant portal for managing transactions and generating payment codes.",
+  "requestFramePermissions": []
+}

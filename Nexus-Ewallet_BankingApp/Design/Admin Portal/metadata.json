@@ -1,0 +1,5 @@
+{
+  "name": "Admin Portal Dashboard",
+  "description": "A comprehensive admin portal with user management, merchant management, support chatbot, and analytics dashboard.",
+  "requestFramePermissions": []
+}
